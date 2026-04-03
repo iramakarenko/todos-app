@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&family=Nunito:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --yellow:       #F8EC7A;
+  --yellow-dark:  #c8bc50;
+  --yellow-soft:  #FEFBE8;
+  --blue:         #4975C3;
+  --blue-soft:    #EBF0FA;
+  --green:        #489C7D;
+  --green-soft:   #E8F5F0;
+  --pink:         #FAA0D1;
+  --pink-soft:    #FEF0F8;
+  --black:        #1E1C18;
+  --gray:         #9B9585;
+  --border:       #E8E4D8;
+  --bg:           #FDFAF0;
+  --surface:      #FFFFFF;
+  --shadow:       3px 3px 0 var(--black);
+  --radius:       14px;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  color: var(--black);
+  min-height: 100vh;
+}
+
+.title-font { font-family: 'Titan One', cursive; }
+
+button { cursor: pointer; font-family: inherit; }
+input, select { font-family: inherit; }
+
+@keyframes spin    { to { transform: rotate(360deg); } }
+@keyframes fadeIn  { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
